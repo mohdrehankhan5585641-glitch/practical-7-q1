@@ -12,3 +12,7 @@ print("The subtraction is ",add)
 
 multi=a*b
 print("the multiplication is",multi)
+
+
+div=a/b
+print("the division is",div)
