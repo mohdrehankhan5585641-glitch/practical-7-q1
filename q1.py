@@ -9,3 +9,6 @@ b=int(input("enter second number:"))
 
 add=a+b
 print("The subtraction is ",add)
+
+multi=a*b
+print("the multiplication is",multi)
